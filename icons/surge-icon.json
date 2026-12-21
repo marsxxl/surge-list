@@ -1,0 +1,126 @@
+{
+  "name": "Mars Icons",
+  "description": "VPS · 骨干线路 · 专线与策略组",
+  "icons": [
+    {
+      "name": "BWG",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/BWG.png"
+    },
+    {
+      "name": "DMIT",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/DMIT.png"
+    },
+    {
+      "name": "DMIT-JP",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/DMIT-JP.png"
+    },
+    {
+      "name": "VPS",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/VPS.png"
+    },
+    {
+      "name": "Cloud",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Cloud.png"
+    },
+    {
+      "name": "Relay",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Relay.png"
+    },
+    {
+      "name": "CN2",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CN2.png"
+    },
+    {
+      "name": "GIA",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/GIA.png"
+    },
+    {
+      "name": "CN2-GIA",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CN2-GIA.png"
+    },
+    {
+      "name": "CN2-GT",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CN2-GT.png"
+    },
+    {
+      "name": "CTGNet",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CTGNet.png"
+    },
+    {
+      "name": "ChinaNet",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/ChinaNet.png"
+    },
+    {
+      "name": "9929",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/9929.png"
+    },
+    {
+      "name": "4837",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/4837.png"
+    },
+    {
+      "name": "CUII",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CUII.png"
+    },
+    {
+      "name": "CMI",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CMI.png"
+    },
+    {
+      "name": "CMIN2",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CMIN2.png"
+    },
+    {
+      "name": "CMNET",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CMNET.png"
+    },
+    {
+      "name": "IEPL",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/IEPL.png"
+    },
+    {
+      "name": "IPLC",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/IPLC.png"
+    },
+    {
+      "name": "BGP",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/BGP.png"
+    },
+    {
+      "name": "Direct",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Direct.png"
+    },
+    {
+      "name": "Auto",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Auto.png"
+    },
+    {
+      "name": "Fallback",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Fallback.png"
+    }
+  ]
+}
