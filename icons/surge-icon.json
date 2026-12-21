@@ -1,125 +1,575 @@
 {
   "name": "Mars Icons",
-  "description": "VPS · 骨干线路 · 专线与策略组",
+  "description": "VPS · AI · Routes · Regions · Apps · Classic",
   "icons": [
     {
-      "name": "BWG",
+      "name": "BWG-A",
       "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-BWG-A.png"
+    },
+    {
+      "name": "DMIT-A",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DMIT-A.png"
+    },
+    {
+      "name": "DMIT-JP-A",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DMIT-JP-A.png"
+    },
+    {
+      "name": "BWG-B",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-BWG-B.png"
+    },
+    {
+      "name": "DMIT-B",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DMIT-B.png"
+    },
+    {
+      "name": "DMIT-JP-B",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DMIT-JP-B.png"
+    },
+    {
+      "name": "BWG-E",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-BWG-E.png"
+    },
+    {
+      "name": "DMIT-E",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DMIT-E.png"
+    },
+    {
+      "name": "DMIT-JP-E",
+      "category": "VPS",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DMIT-JP-E.png"
+    },
+    {
+      "name": "Claude-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Claude-01.png"
+    },
+    {
+      "name": "Claude-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Claude-02.png"
+    },
+    {
+      "name": "Claude-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Claude-03.png"
+    },
+    {
+      "name": "Claude-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Claude-04.png"
+    },
+    {
+      "name": "Claude-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Claude-05.png"
+    },
+    {
+      "name": "Claude-06",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Claude-06.png"
+    },
+    {
+      "name": "Antigravity-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Antigravity-01.png"
+    },
+    {
+      "name": "Antigravity-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Antigravity-02.png"
+    },
+    {
+      "name": "Antigravity-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Antigravity-03.png"
+    },
+    {
+      "name": "Antigravity-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Antigravity-04.png"
+    },
+    {
+      "name": "Antigravity-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Antigravity-05.png"
+    },
+    {
+      "name": "Antigravity-06",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Antigravity-06.png"
+    },
+    {
+      "name": "Gemini-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Gemini-01.png"
+    },
+    {
+      "name": "Gemini-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Gemini-02.png"
+    },
+    {
+      "name": "Gemini-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Gemini-03.png"
+    },
+    {
+      "name": "Gemini-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Gemini-04.png"
+    },
+    {
+      "name": "Gemini-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Gemini-05.png"
+    },
+    {
+      "name": "Gemini-06",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Gemini-06.png"
+    },
+    {
+      "name": "ChatGPT-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-ChatGPT-01.png"
+    },
+    {
+      "name": "ChatGPT-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-ChatGPT-02.png"
+    },
+    {
+      "name": "ChatGPT-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-ChatGPT-03.png"
+    },
+    {
+      "name": "ChatGPT-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-ChatGPT-04.png"
+    },
+    {
+      "name": "ChatGPT-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-ChatGPT-05.png"
+    },
+    {
+      "name": "Codex-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Codex-01.png"
+    },
+    {
+      "name": "Codex-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Codex-02.png"
+    },
+    {
+      "name": "Codex-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Codex-03.png"
+    },
+    {
+      "name": "Codex-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Codex-04.png"
+    },
+    {
+      "name": "Codex-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Codex-05.png"
+    },
+    {
+      "name": "DeepSeek-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DeepSeek-01.png"
+    },
+    {
+      "name": "DeepSeek-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DeepSeek-02.png"
+    },
+    {
+      "name": "DeepSeek-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DeepSeek-03.png"
+    },
+    {
+      "name": "DeepSeek-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DeepSeek-04.png"
+    },
+    {
+      "name": "DeepSeek-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-DeepSeek-05.png"
+    },
+    {
+      "name": "Grok-01",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Grok-01.png"
+    },
+    {
+      "name": "Grok-02",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Grok-02.png"
+    },
+    {
+      "name": "Grok-03",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Grok-03.png"
+    },
+    {
+      "name": "Grok-04",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Grok-04.png"
+    },
+    {
+      "name": "Grok-05",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Grok-05.png"
+    },
+    {
+      "name": "VPS Pro",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-VPS.png"
+    },
+    {
+      "name": "Snell",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Snell.png"
+    },
+    {
+      "name": "Tailscale",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Tailscale.png"
+    },
+    {
+      "name": "Relay Pro",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Relay.png"
+    },
+    {
+      "name": "Proxy",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Proxy.png"
+    },
+    {
+      "name": "FC",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-FC.png"
+    },
+    {
+      "name": "Auto Pro",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Auto.png"
+    },
+    {
+      "name": "Direct Pro",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Direct.png"
+    },
+    {
+      "name": "Fallback Pro",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Fallback.png"
+    },
+    {
+      "name": "Cloud Pro",
+      "category": "Network",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Cloud.png"
+    },
+    {
+      "name": "CN2 Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CN2.png"
+    },
+    {
+      "name": "GIA Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-GIA.png"
+    },
+    {
+      "name": "CN2-GIA Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CN2-GIA.png"
+    },
+    {
+      "name": "CN2-GT Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CN2-GT.png"
+    },
+    {
+      "name": "CTGNet Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CTGNet.png"
+    },
+    {
+      "name": "ChinaNet Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-ChinaNet.png"
+    },
+    {
+      "name": "9929 Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-9929.png"
+    },
+    {
+      "name": "4837 Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-4837.png"
+    },
+    {
+      "name": "CUII Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CUII.png"
+    },
+    {
+      "name": "CMI Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CMI.png"
+    },
+    {
+      "name": "CMIN2 Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CMIN2.png"
+    },
+    {
+      "name": "CMNET Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-CMNET.png"
+    },
+    {
+      "name": "IEPL Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-IEPL.png"
+    },
+    {
+      "name": "IPLC Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-IPLC.png"
+    },
+    {
+      "name": "BGP Pro",
+      "category": "Routes",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-BGP.png"
+    },
+    {
+      "name": "HK",
+      "category": "Regions",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-HK.png"
+    },
+    {
+      "name": "TW",
+      "category": "Regions",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-TW.png"
+    },
+    {
+      "name": "SG",
+      "category": "Regions",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-SG.png"
+    },
+    {
+      "name": "JP",
+      "category": "Regions",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-JP.png"
+    },
+    {
+      "name": "US",
+      "category": "Regions",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-US.png"
+    },
+    {
+      "name": "Other",
+      "category": "Regions",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Other.png"
+    },
+    {
+      "name": "Cursor",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Cursor.png"
+    },
+    {
+      "name": "OpenRouter",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-OpenRouter.png"
+    },
+    {
+      "name": "AI-Studio",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-AI-Studio.png"
+    },
+    {
+      "name": "Perplexity",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Perplexity.png"
+    },
+    {
+      "name": "Mira",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Mira.png"
+    },
+    {
+      "name": "Paseo",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Paseo.png"
+    },
+    {
+      "name": "PopAgent",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-PopAgent.png"
+    },
+    {
+      "name": "T3-Code",
+      "category": "Tools",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-T3-Code.png"
+    },
+    {
+      "name": "Apple",
+      "category": "Apps",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Apple.png"
+    },
+    {
+      "name": "Telegram",
+      "category": "Apps",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Telegram.png"
+    },
+    {
+      "name": "Twitter",
+      "category": "Apps",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-Twitter.png"
+    },
+    {
+      "name": "YouTube",
+      "category": "Apps",
+      "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/M2-YouTube.png"
+    },
+    {
+      "name": "BWG",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/BWG.png"
     },
     {
       "name": "DMIT",
-      "category": "VPS",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/DMIT.png"
     },
     {
       "name": "DMIT-JP",
-      "category": "VPS",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/DMIT-JP.png"
     },
     {
       "name": "VPS",
-      "category": "VPS",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/VPS.png"
     },
     {
       "name": "Cloud",
-      "category": "VPS",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Cloud.png"
     },
     {
       "name": "Relay",
-      "category": "Network",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Relay.png"
     },
     {
       "name": "CN2",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CN2.png"
     },
     {
       "name": "GIA",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/GIA.png"
     },
     {
       "name": "CN2-GIA",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CN2-GIA.png"
     },
     {
       "name": "CN2-GT",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CN2-GT.png"
     },
     {
       "name": "CTGNet",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CTGNet.png"
     },
     {
       "name": "ChinaNet",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/ChinaNet.png"
     },
     {
       "name": "9929",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/9929.png"
     },
     {
       "name": "4837",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/4837.png"
     },
     {
       "name": "CUII",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CUII.png"
     },
     {
       "name": "CMI",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CMI.png"
     },
     {
       "name": "CMIN2",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CMIN2.png"
     },
     {
       "name": "CMNET",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/CMNET.png"
     },
     {
       "name": "IEPL",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/IEPL.png"
     },
     {
       "name": "IPLC",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/IPLC.png"
     },
     {
       "name": "BGP",
-      "category": "Routes",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/BGP.png"
     },
     {
       "name": "Direct",
-      "category": "Network",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Direct.png"
     },
     {
       "name": "Auto",
-      "category": "Network",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Auto.png"
     },
     {
       "name": "Fallback",
-      "category": "Network",
+      "category": "Classic",
       "url": "https://raw.githubusercontent.com/marsxxl/surge-list/master/icons/Fallback.png"
     }
   ]
