@@ -1,0 +1,26 @@
+# Anthropic
+# > Claude / Anthropic
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,clau.de
+
+# > Claude Services
+DOMAIN,anthropic.auth0.com
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,anthropic-com.ghost.io
+DOMAIN,anthropic.com.cdn.cloudflare.net
+
+# > Claude Verification
+DOMAIN-SUFFIX,hcaptcha.com
+
+# > Claude IPv4
+IP-CIDR,160.79.104.0/23,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
+
+# > Claude IPv6
+IP-CIDR6,2607:6bc0::/48,no-resolve

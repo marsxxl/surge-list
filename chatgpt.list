@@ -1,0 +1,35 @@
+# > ChatGPT
+# OpenAI / ChatGPT / Codex
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chat.com
+
+# Static / Files / Services
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,openaimerge.com
+
+# Sora
+DOMAIN-SUFFIX,sora.com
+
+# Diagnostics
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+
+# Verification
+DOMAIN,challenges.cloudflare.com
+
+# Authentication
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+
+# Payment
+DOMAIN,js.stripe.com
+
+# Monitoring
+DOMAIN,rum.browser-intake-datadoghq.com
